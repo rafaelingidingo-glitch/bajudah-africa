@@ -8,12 +8,10 @@ export default function Template({ children }: { children: React.ReactNode }) {
 
   return (
     <motion.div
-      initial={reduce ? false : { opacity: 0, y: 12 }}
-      animate={{ opacity: 1, y: 0 }}
+      initial={reduce ? false : { opacity: 0 }}
+      animate={{ opacity: 1 }}
       transition={
-        reduce
-          ? { duration: 0 }
-          : { duration: 0.32, ease: EASE_OUT }
+        reduce ? { duration: 0 } : { duration: 0.28, ease: EASE_OUT }
       }
     >
       {children}
