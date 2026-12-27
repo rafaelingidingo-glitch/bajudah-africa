@@ -41,7 +41,7 @@ export default async function ContactPage({
         aria-label="Contact and quote request"
       >
         <div className="grid gap-8 lg:grid-cols-[0.82fr_1.18fr] lg:gap-14">
-          <aside className="space-y-5" aria-label="Contact details">
+          <aside className="order-2 space-y-5 lg:order-1" aria-label="Contact details">
             <Reveal>
             <div className="rounded-[18px] bg-navy p-6 text-white sm:p-7">
               <h2 className="text-[clamp(1.5rem,2.4vw,1.9rem)] font-semibold leading-tight tracking-[-0.02em]">
@@ -146,14 +146,16 @@ export default async function ContactPage({
             </Reveal>
           </aside>
 
-          <ContactForm
-            minerals={minerals.map((mineral) => ({
-              slug: mineral.slug,
-              name: mineral.name,
-            }))}
-            initialType={initialType}
-            initialMineral={initialMineral}
-          />
+          <div className="order-1 lg:order-2">
+            <ContactForm
+              minerals={minerals.map((mineral) => ({
+                slug: mineral.slug,
+                name: mineral.name,
+              }))}
+              initialType={initialType}
+              initialMineral={initialMineral}
+            />
+          </div>
         </div>
       </section>
     </>
