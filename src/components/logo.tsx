@@ -6,17 +6,18 @@ export function Logo({
   className,
   priority = false,
 }: {
-  /** "dark" = logo for navy surfaces, "light" = logo for light surfaces */
+  /** "dark" = white/gold logo for navy surfaces, "light" = navy/gold logo for light surfaces */
   variant?: "light" | "dark";
   className?: string;
   priority?: boolean;
 }) {
+  const dark = variant === "dark";
   return (
     <Image
-      src="/brand/new logo.jpg"
+      src={dark ? "/brand/logo-dark.png" : "/brand/logo-light.png"}
       alt="BAJUDAH AFRICA"
-      width={1600}
-      height={398}
+      width={1941}
+      height={567}
       priority={priority}
       className={cn("h-8 w-auto select-none", className)}
     />
