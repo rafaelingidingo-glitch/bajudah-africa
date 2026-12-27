@@ -67,7 +67,7 @@ export function NewsletterForm({
             aria-invalid={error ? true : undefined}
             aria-describedby={error ? `${id}-error` : `${id}-consent`}
             className={cn(
-              "h-12 min-w-0 w-full flex-1 rounded-full border px-4 text-sm outline-none transition-colors placeholder:text-navy/40 focus:border-gold focus:ring-2 focus:ring-gold/30 sm:px-5",
+              "h-14 min-w-0 w-full flex-1 rounded-full border px-5 text-base outline-none transition-colors placeholder:text-navy/40 focus:border-gold focus:ring-2 focus:ring-gold/30 sm:px-6",
               dark
                 ? "border-white/20 bg-white/5 text-white placeholder:text-white/40"
                 : "border-line bg-white text-navy",
@@ -76,7 +76,7 @@ export function NewsletterForm({
           />
           <button
             type="submit"
-            className="group inline-flex h-12 w-full shrink-0 items-center justify-center gap-2 rounded-full bg-gold px-5 text-sm font-medium leading-none text-navy transition-all duration-200 hover:bg-gold-soft active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-white sm:w-auto sm:px-6"
+            className="group inline-flex h-14 w-full shrink-0 items-center justify-center gap-2 rounded-full bg-gold px-6 text-base font-medium leading-none text-navy transition-all duration-200 hover:bg-gold-soft active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-white sm:w-auto sm:px-7"
           >
             Subscribe
             <ArrowUpRight

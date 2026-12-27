@@ -100,6 +100,17 @@ export function Footer() {
         <div className="mt-12 flex flex-col gap-2 border-t border-white/10 pt-6 text-xs text-white/50 sm:flex-row sm:items-center sm:justify-between">
           <p>© {year} BAJUDAH AFRICA. All rights reserved.</p>
           <p>{COMPANY.address.full}</p>
+          <p>
+            Website developed by{" "}
+            <a
+              href="https://www.rwextech.co.tz/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-medium text-gold transition-colors hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
+            >
+              rwextech
+            </a>
+          </p>
         </div>
       </div>
     </footer>
