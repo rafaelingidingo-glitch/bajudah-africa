@@ -13,7 +13,7 @@ export function Logo({
 }) {
   return (
     <Image
-      src="/brand/logo.jpg"
+      src="/brand/new logo.jpg"
       alt="BAJUDAH AFRICA"
       width={1600}
       height={398}
