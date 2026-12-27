@@ -16,8 +16,8 @@ export function Logo({
     <Image
       src={dark ? "/brand/logo-dark.png" : "/brand/logo-light.png"}
       alt="BAJUDAH AFRICA"
-      width={1311}
-      height={337}
+      width={1424}
+      height={398}
       priority={priority}
       className={cn("h-8 w-auto select-none", className)}
     />
