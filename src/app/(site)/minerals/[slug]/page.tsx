@@ -4,7 +4,12 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft } from "lucide-react";
 import { ActionLink } from "@/components/action-link";
-import { ImageReveal, StaggerGroup, StaggerItem } from "@/components/motion";
+import {
+  ImageReveal,
+  Reveal,
+  StaggerGroup,
+  StaggerItem,
+} from "@/components/motion";
 import { MineralCard } from "@/components/mineral-card";
 import { getMineralBySlug, getPublishedMinerals } from "@/lib/minerals";
 import { quoteHref } from "@/lib/site-data";
@@ -121,6 +126,7 @@ export default async function MineralDetailPage({
           </div>
 
           <div>
+            <Reveal>
             <div className="flex items-center gap-4">
               <span className="text-[11px] font-medium uppercase tracking-[0.22em] text-teal">
                 Overview
@@ -131,7 +137,9 @@ export default async function MineralDetailPage({
             <h2 className="mt-5 text-[clamp(1.75rem,3vw,2.4rem)] font-semibold leading-[1.12] tracking-[-0.02em] text-navy">
               About {mineral.name.toLowerCase()}.
             </h2>
+            </Reveal>
 
+            <Reveal delay={0.08}>
             {paragraphs.map((paragraph, index) => (
               <p
                 key={index}
@@ -140,7 +148,9 @@ export default async function MineralDetailPage({
                 {paragraph}
               </p>
             ))}
+            </Reveal>
 
+            <Reveal delay={0.16}>
             <div className="mt-9">
               <h3 className="text-sm font-semibold text-navy">
                 Enquiry details
@@ -183,7 +193,9 @@ export default async function MineralDetailPage({
                 ))}
               </dl>
             </div>
+            </Reveal>
 
+            <Reveal delay={0.24}>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <ActionLink href={quoteHref(mineral.slug)}>
                 Request a Quote
@@ -196,6 +208,7 @@ export default async function MineralDetailPage({
                 Browse all minerals
               </ActionLink>
             </div>
+            </Reveal>
           </div>
         </div>
       </section>

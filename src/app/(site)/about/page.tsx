@@ -1,7 +1,12 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { LedgerHeading } from "@/components/ledger-heading";
-import { ImageReveal, StaggerGroup, StaggerItem } from "@/components/motion";
+import {
+  ImageReveal,
+  Reveal,
+  StaggerGroup,
+  StaggerItem,
+} from "@/components/motion";
 import { ProcessJourney } from "@/components/process-journey";
 import { SectionCta } from "@/components/section-cta";
 import { ABOUT_PRINCIPLES, COMPANY } from "@/lib/site-data";
@@ -49,18 +54,21 @@ export default function AboutPage() {
           </div>
 
           <div>
-            <LedgerHeading
-              id="who-heading"
-              stacked
-              label="Who we are"
-              title={
-                <>
-                  A trading company built on{" "}
-                  <span className="text-teal">clear communication.</span>
-                </>
-              }
-            />
-            <div className="mt-5 space-y-4 text-base leading-[1.78] text-muted">
+            <Reveal>
+              <LedgerHeading
+                id="who-heading"
+                stacked
+                label="Who we are"
+                title={
+                  <>
+                    A trading company built on{" "}
+                    <span className="text-teal">clear communication.</span>
+                  </>
+                }
+              />
+            </Reveal>
+            <Reveal delay={0.08}>
+              <div className="mt-5 space-y-4 text-base leading-[1.78] text-muted">
               <p>
                 BAJUDAH AFRICA is an international mineral trading and supply
                 company based in Nairobi, Kenya.
@@ -75,6 +83,7 @@ export default function AboutPage() {
                 structured enquiries, and follow up directly with each buyer.
               </p>
             </div>
+            </Reveal>
           </div>
         </div>
       </section>
@@ -95,6 +104,7 @@ export default function AboutPage() {
           />
 
           <div className="mt-10 grid gap-8 lg:grid-cols-[1fr_1fr] lg:gap-16">
+            <Reveal>
             <div className="space-y-4 text-base leading-[1.78] text-muted">
               <p>
                 We work with independent miners and traders across East Africa.
@@ -103,11 +113,13 @@ export default function AboutPage() {
               </p>
               <p>
                 Buyers submit their mineral and quantity requirements through
-                our enquiry form. We then follow up to discuss the enquiry and
+                our enquiry form.                 We then follow up to discuss the enquiry and
                 next steps directly.
               </p>
             </div>
+            </Reveal>
 
+            <Reveal delay={0.1}>
             <dl className="divide-y divide-line self-start rounded-[16px] border border-line bg-white px-6 sm:px-7">
               {FACTS.map((fact) => (
                 <div
@@ -123,6 +135,7 @@ export default function AboutPage() {
                 </div>
               ))}
             </dl>
+            </Reveal>
           </div>
         </div>
       </section>

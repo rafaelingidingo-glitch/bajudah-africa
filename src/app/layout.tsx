@@ -1,6 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import { Poppins } from "next/font/google";
 import "./globals.css";
+import { ScrollProgress } from "@/components/scroll-progress";
+import { SmoothScroll } from "@/components/smooth-scroll";
 
 const poppins = Poppins({
   subsets: ["latin"],
@@ -72,6 +74,8 @@ export default function RootLayout({
             "[data-reveal]{opacity:1!important;transform:none!important;clip-path:none!important}"
           }</style>
         </noscript>
+        <SmoothScroll />
+        <ScrollProgress />
         {children}
       </body>
     </html>

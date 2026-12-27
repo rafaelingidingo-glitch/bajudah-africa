@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Mail, MapPin, Phone } from "lucide-react";
 import { ContactForm } from "@/components/contact-form";
+import { Reveal } from "@/components/motion";
 import { getPublishedMinerals } from "@/lib/minerals";
 import { COMPANY } from "@/lib/site-data";
 
@@ -41,6 +42,7 @@ export default async function ContactPage({
       >
         <div className="grid gap-8 lg:grid-cols-[0.82fr_1.18fr] lg:gap-14">
           <aside className="space-y-5" aria-label="Contact details">
+            <Reveal>
             <div className="rounded-[18px] bg-navy p-6 text-white sm:p-7">
               <h2 className="text-[clamp(1.5rem,2.4vw,1.9rem)] font-semibold leading-tight tracking-[-0.02em]">
                 Talk to BAJUDAH AFRICA.
@@ -105,7 +107,9 @@ export default async function ContactPage({
                 </li>
               </ul>
             </div>
+            </Reveal>
 
+            <Reveal delay={0.1}>
             <div className="rounded-[18px] border border-line bg-white p-6 sm:p-7">
               <h2 className="text-sm font-semibold text-navy">
                 What happens next?
@@ -139,6 +143,7 @@ export default async function ContactPage({
                 </li>
               </ol>
             </div>
+            </Reveal>
           </aside>
 
           <ContactForm

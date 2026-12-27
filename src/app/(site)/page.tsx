@@ -191,15 +191,17 @@ export default async function HomePage() {
         <div className="ba-container">
           <div className="grid gap-8 border-y border-line py-10 lg:grid-cols-[1fr_0.9fr] lg:items-center lg:gap-16 lg:py-12">
             <div>
-              <p className="text-[11px] font-medium uppercase tracking-[0.24em] text-teal">
-                Newsletter
-              </p>
-              <h2
-                id="newsletter-heading"
-                className="mt-3 text-balance text-[clamp(1.8rem,3.2vw,2.5rem)] font-semibold leading-[1.1] tracking-[-0.02em] text-navy"
-              >
-                Stay in touch with BAJUDAH AFRICA.
-              </h2>
+              <Reveal>
+                <p className="text-[11px] font-medium uppercase tracking-[0.24em] text-teal">
+                  Newsletter
+                </p>
+                <h2
+                  id="newsletter-heading"
+                  className="mt-3 text-balance text-[clamp(1.8rem,3.2vw,2.5rem)] font-semibold leading-[1.1] tracking-[-0.02em] text-navy"
+                >
+                  Stay in touch with BAJUDAH AFRICA.
+                </h2>
+              </Reveal>
             </div>
             <NewsletterForm variant="light" />
           </div>
