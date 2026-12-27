@@ -1,0 +1,263 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  /* BAJUDAH AFRICA brand palette — exactly three brand colours */
+  --color-navy: #0f1c38;
+  --color-teal: #0b4352;
+  --color-gold: #fa932c;
+
+  /* White + navy-derived neutrals */
+  --color-mist: #f5f7fa;
+  --color-line: rgba(15, 28, 56, 0.12);
+  --color-muted: rgba(15, 28, 56, 0.68);
+  --color-muted-dark: rgba(255, 255, 255, 0.72);
+  --color-gold-soft: #f9a64a;
+
+  --font-sans: var(--font-poppins), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", sans-serif;
+
+  --shadow-card: 0 15px 35px rgba(15, 28, 56, 0.1);
+}
+
+:root {
+  --nav-height: 76px;
+  --ba-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  * {
+    border-color: rgba(15, 28, 56, 0.12);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 96px;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background: #ffffff;
+    color: #0f1c38;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-sans);
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    background: #fa932c;
+    color: #0f1c38;
+  }
+
+  :focus-visible {
+    outline: 2px solid #fa932c;
+    outline-offset: 2px;
+  }
+
+  input,
+  select,
+  textarea {
+    box-sizing: border-box;
+    max-width: 100%;
+    min-width: 0;
+    font: inherit;
+  }
+
+  select {
+    width: 100%;
+    text-overflow: ellipsis;
+  }
+}
+
+/* Shared container */
+.ba-container {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 1200px;
+  padding-inline: 20px;
+}
+
+@media (min-width: 640px) {
+  .ba-container {
+    padding-inline: 32px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .ba-container {
+    padding-inline: 40px;
+  }
+}
+
+/* Tabular numerals for ledger indexes and quantities */
+.tabular {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+
+/* Subtle fixed grid used behind dark hero sections */
+.ba-hero-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.8), transparent 82%);
+}
+
+/* Process journey: gold node pulse and per-stage glyph micro-interactions */
+.ba-process-pulse {
+  animation: ba-process-pulse 2.8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+@keyframes ba-process-pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.5;
+  }
+  70%,
+  100% {
+    transform: scale(2.15);
+    opacity: 0;
+  }
+}
+
+.ba-process-glyph svg * {
+  transition:
+    transform 0.55s var(--ba-ease-out),
+    opacity 0.4s ease,
+    stroke 0.4s ease;
+}
+
+/* 01 — Source: strata lines shift in alternating directions */
+.ba-glyph-strata-1,
+.ba-glyph-strata-2,
+.ba-glyph-strata-3 {
+  transform: translateX(0);
+}
+.ba-process-glyph[data-active="true"] .ba-glyph-strata-1,
+.group:hover .ba-glyph-strata-1 {
+  transform: translateX(2px);
+}
+.ba-process-glyph[data-active="true"] .ba-glyph-strata-2,
+.group:hover .ba-glyph-strata-2 {
+  transform: translateX(-2px);
+}
+.ba-process-glyph[data-active="true"] .ba-glyph-strata-3,
+.group:hover .ba-glyph-strata-3 {
+  transform: translateX(2.5px);
+}
+
+/* 02 — Connect: the gold bridge extends and the two nodes move closer */
+.ba-glyph-bridge {
+  transform: scaleX(0.55);
+  transform-origin: center;
+}
+.ba-glyph-node-l,
+.ba-glyph-node-r {
+  transform: translateX(0);
+}
+.ba-process-glyph[data-active="true"] .ba-glyph-bridge,
+.group:hover .ba-glyph-bridge {
+  transform: scaleX(1);
+}
+.ba-process-glyph[data-active="true"] .ba-glyph-node-l,
+.group:hover .ba-glyph-node-l {
+  transform: translateX(1.5px);
+}
+.ba-process-glyph[data-active="true"] .ba-glyph-node-r,
+.group:hover .ba-glyph-node-r {
+  transform: translateX(-1.5px);
+}
+
+/* 03 — Enquire: ledger lines fill and the gold arrow nudges forward */
+.ba-glyph-line {
+  transform-origin: left center;
+}
+.ba-glyph-line-1 {
+  transform: scaleX(0.7);
+}
+.ba-glyph-line-2 {
+  transform: scaleX(0.55);
+}
+.ba-glyph-line-3 {
+  transform: scaleX(0.5);
+}
+.ba-glyph-send {
+  transform: translateX(0);
+}
+.ba-process-glyph[data-active="true"] .ba-glyph-line-1,
+.ba-process-glyph[data-active="true"] .ba-glyph-line-2,
+.ba-process-glyph[data-active="true"] .ba-glyph-line-3,
+.group:hover .ba-glyph-line-1,
+.group:hover .ba-glyph-line-2,
+.group:hover .ba-glyph-line-3 {
+  transform: scaleX(1);
+}
+.ba-process-glyph[data-active="true"] .ba-glyph-send,
+.group:hover .ba-glyph-send {
+  transform: translateX(1px);
+}
+
+/* 04 — Coordinate: corner brackets draw inward around the gold core */
+.ba-glyph-frame,
+.ba-glyph-core {
+  transform-origin: center;
+}
+.ba-glyph-frame {
+  transform: scale(1);
+}
+.ba-glyph-core {
+  transform: scale(1);
+}
+.ba-process-glyph[data-active="true"] .ba-glyph-frame,
+.group:hover .ba-glyph-frame {
+  transform: scale(0.86);
+}
+.ba-process-glyph[data-active="true"] .ba-glyph-core,
+.group:hover .ba-glyph-core {
+  transform: scale(1.25);
+}
+
+/* Respect reduced motion everywhere */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+    clip-path: none !important;
+  }
+}
+
+/* Admin helpers */
+.admin-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.admin-scroll::-webkit-scrollbar-thumb {
+  background: rgba(15, 28, 56, 0.2);
+  border-radius: 999px;
+}

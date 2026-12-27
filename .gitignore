@@ -1,0 +1,48 @@
+# dependencies
+node_modules/
+
+# build output
+.next/
+out/
+build/
+dist/
+
+# env
+.env
+.env.*
+!.env.example
+
+# prisma generated (optional)
+# generated/
+
+# logs
+*.log
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# temp
+tmp/
+temp/
+*.tmp
+
+# local research and uploads
+upload/
+tool-results/
+tests/
+.zscripts/
+examples/
+download/
+design.md
+BAJUDAH_DESIGN_RESEARCH.md
+Caddyfile
+
+# generated/build metadata
+tsconfig.tsbuildinfo
+.zscripts/dev.pid
+
+# vercel
+.vercel
