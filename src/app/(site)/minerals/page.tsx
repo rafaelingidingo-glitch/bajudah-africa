@@ -7,7 +7,7 @@ import { getPublishedMinerals } from "@/lib/minerals";
 export const metadata: Metadata = {
   title: "Minerals",
   description:
-    "Explore East African minerals sourced by BAJUDAH AFRICA: gold, copper, tanzanite, diamond and ruby. Request a quote for international supply.",
+    "Explore East African minerals sourced by BAJUDAH AFRICA: gold, copper cathode, copper concentrate, copper wire scrap, tanzanite, diamond and ruby. Request a quote for international supply.",
 };
 
 export default async function MineralsPage() {

@@ -57,22 +57,56 @@ export function Footer() {
                   className="mt-0.5 h-4 w-4 shrink-0 text-gold"
                   aria-hidden="true"
                 />
-                <address className="not-italic leading-[1.65]">
-                  {COMPANY.address.line1}
-                  <br />
-                  {COMPANY.address.line2}
-                  <br />
-                  {COMPANY.address.city}, {COMPANY.address.country}
-                </address>
+                <div>
+                  <span className="block text-[11px] font-medium uppercase tracking-[0.16em] text-white/45">
+                    Kenya office
+                  </span>
+                  <address className="mt-1 not-italic leading-[1.65]">
+                    {COMPANY.address.line1}
+                    <br />
+                    {COMPANY.address.line2}
+                    <br />
+                    {COMPANY.address.city}, {COMPANY.address.country}
+                  </address>
+                  <a
+                    href={`tel:${COMPANY.phoneRaw}`}
+                    className="mt-1 inline-flex min-h-10 items-center gap-3 transition-colors hover:text-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
+                  >
+                    <Phone
+                      className="h-4 w-4 shrink-0 text-gold"
+                      aria-hidden="true"
+                    />
+                    {COMPANY.phone}
+                  </a>
+                </div>
               </li>
-              <li>
-                <a
-                  href={`tel:${COMPANY.phoneRaw}`}
-                  className="inline-flex min-h-10 items-center gap-3 transition-colors hover:text-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
-                >
-                  <Phone className="h-4 w-4 shrink-0 text-gold" aria-hidden="true" />
-                  {COMPANY.phone}
-                </a>
+              <li className="flex items-start gap-3">
+                <MapPin
+                  className="mt-0.5 h-4 w-4 shrink-0 text-gold"
+                  aria-hidden="true"
+                />
+                <div>
+                  <span className="block text-[11px] font-medium uppercase tracking-[0.16em] text-white/45">
+                    Tanzania office
+                  </span>
+                  <address className="mt-1 not-italic leading-[1.65]">
+                    {COMPANY.tanzania.address.line1}
+                    <br />
+                    {COMPANY.tanzania.address.line2}
+                    <br />
+                    {COMPANY.tanzania.address.city}, {COMPANY.tanzania.address.country}
+                  </address>
+                  <a
+                    href={`tel:${COMPANY.tanzania.phoneRaw}`}
+                    className="mt-1 inline-flex min-h-10 items-center gap-3 transition-colors hover:text-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
+                  >
+                    <Phone
+                      className="h-4 w-4 shrink-0 text-gold"
+                      aria-hidden="true"
+                    />
+                    {COMPANY.tanzania.phone}
+                  </a>
+                </div>
               </li>
               <li>
                 <a
@@ -99,7 +133,10 @@ export function Footer() {
 
         <div className="mt-12 flex flex-col gap-2 border-t border-white/10 pt-6 text-xs text-white/50 sm:flex-row sm:items-center sm:justify-between">
           <p>© {year} BAJUDAH AFRICA. All rights reserved.</p>
-          <p>{COMPANY.address.full}</p>
+          <p>
+            {COMPANY.address.city}, {COMPANY.address.country} ·{" "}
+            {COMPANY.tanzania.address.city}, {COMPANY.tanzania.address.country}
+          </p>
           <p>
             Website developed by{" "}
             <a

@@ -14,13 +14,17 @@ import { ABOUT_PRINCIPLES, COMPANY } from "@/lib/site-data";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "BAJUDAH AFRICA sources minerals from independent miners and traders across East Africa and connects supply with international buyers from its base in Nairobi, Kenya.",
+    "BAJUDAH AFRICA sources minerals from independent miners and traders across East Africa and connects supply with international buyers from offices in Nairobi, Kenya and Dar es Salaam, Tanzania.",
 };
 
 const FACTS = [
   {
-    label: "Office",
+    label: "Kenya office",
     value: COMPANY.address.full,
+  },
+  {
+    label: "Tanzania office",
+    value: COMPANY.tanzania.address.full,
   },
   {
     label: "Focus",
@@ -42,8 +46,8 @@ export default function AboutPage() {
             <ImageReveal className="relative overflow-hidden rounded-[16px] border border-line sm:rounded-[20px]">
               <div className="relative aspect-[4/3] w-full">
                 <Image
-                  src="/images/site/about-sourcing.webp"
-                  alt="A mineral trader inspecting rough stones with a loupe at a wooden sorting table"
+                  src="/images/site/mine-artisanal.webp"
+                  alt="Artisanal miners working on a rocky hillside at an East African mine site"
                   fill
                   priority
                   sizes="(min-width: 1024px) 560px, 92vw"
@@ -71,7 +75,8 @@ export default function AboutPage() {
               <div className="mt-5 space-y-4 text-base leading-[1.78] text-muted">
               <p>
                 BAJUDAH AFRICA is an international mineral trading and supply
-                company based in Nairobi, Kenya.
+                company with offices in Nairobi, Kenya and Dar es Salaam,
+                Tanzania.
               </p>
               <p>
                 We source minerals from independent miners and traders across
@@ -124,7 +129,7 @@ export default function AboutPage() {
               {FACTS.map((fact) => (
                 <div
                   key={fact.label}
-                  className="grid gap-1.5 py-4 sm:grid-cols-[110px_1fr] sm:gap-5"
+                  className="grid gap-1.5 py-4 sm:grid-cols-[130px_1fr] sm:gap-5"
                 >
                   <dt className="text-[11px] font-medium uppercase tracking-[0.18em] text-teal">
                     {fact.label}

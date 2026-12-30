@@ -106,20 +106,25 @@ export default async function MineralDetailPage({
             </ImageReveal>
 
             {mineral.gallery.length > 0 && (
-              <div className="mt-4 grid grid-cols-3 gap-3">
-                {mineral.gallery.map((image, index) => (
-                  <div
-                    key={`${image}-${index}`}
-                    className="relative aspect-[4/3] overflow-hidden rounded-[12px] border border-line bg-navy/5"
+              <div className="mt-4 grid grid-cols-2 gap-3">
+                {mineral.gallery.map((item) => (
+                  <figure
+                    key={item.image}
+                    className="overflow-hidden rounded-[12px] border border-line bg-white"
                   >
-                    <Image
-                      src={image}
-                      alt={`${mineral.name} specimen view ${index + 2}`}
-                      fill
-                      sizes="180px"
-                      className="object-cover"
-                    />
-                  </div>
+                    <div className="relative aspect-[4/3] overflow-hidden bg-navy/5">
+                      <Image
+                        src={item.image}
+                        alt={item.alt}
+                        fill
+                        sizes="(min-width: 1024px) 280px, 45vw"
+                        className="object-cover"
+                      />
+                    </div>
+                    <figcaption className="px-3 py-2.5 text-xs font-medium leading-snug text-navy">
+                      {item.label}
+                    </figcaption>
+                  </figure>
                 ))}
               </div>
             )}

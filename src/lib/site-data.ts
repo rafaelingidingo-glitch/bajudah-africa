@@ -1,5 +1,11 @@
 import minerals from "@/data/minerals.json";
 
+export type MineralGalleryItem = {
+  image: string;
+  alt: string;
+  label: string;
+};
+
 export type MineralSeed = {
   slug: string;
   name: string;
@@ -7,7 +13,7 @@ export type MineralSeed = {
   fullDescription: string;
   image: string;
   imageAlt: string;
-  gallery: string[];
+  gallery: MineralGalleryItem[];
   specs: { label: string; value: string }[];
   published: boolean;
   sortOrder: number;
@@ -30,6 +36,17 @@ export const COMPANY = {
     country: "Kenya",
     full: "Lenana Road, Hurlingham Estate, Nairobi, Kenya",
   },
+  tanzania: {
+    phone: "+255 774 172 469",
+    phoneRaw: "255774172469",
+    address: {
+      line1: "Plot No. 164",
+      line2: "Mbez Beach, Masana",
+      city: "Dar es Salaam",
+      country: "Tanzania",
+      full: "Plot No. 164, Mbez Beach, Masana, Dar es Salaam, Tanzania",
+    },
+  },
 };
 
 export const NAV_LINKS = [
@@ -43,7 +60,9 @@ export const MINERALS_SEED: MineralSeed[] = minerals as MineralSeed[];
 
 export const QUOTE_MINERAL_OPTIONS = [
   { value: "gold", label: "Gold" },
-  { value: "copper", label: "Copper" },
+  { value: "copper-cathode", label: "Copper Cathode" },
+  { value: "copper-concentrate", label: "Copper Concentrate" },
+  { value: "copper-wire-scrap", label: "Copper Wire Scrap" },
   { value: "tanzanite", label: "Tanzanite" },
   { value: "diamond", label: "Diamond" },
   { value: "ruby", label: "Ruby" },

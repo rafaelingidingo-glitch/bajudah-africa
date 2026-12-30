@@ -77,8 +77,8 @@ export default async function HomePage() {
             <ImageReveal className="relative overflow-hidden rounded-[16px] border border-line sm:rounded-[20px]">
               <div className="relative aspect-[4/3] w-full">
                 <Image
-                  src="/images/site/about-sourcing.webp"
-                  alt="A mineral trader inspecting rough stones with a loupe at a wooden sorting table"
+                  src="/images/site/mine-open-pit.webp"
+                  alt="An open-pit mine with stepped terraces and haul roads in East Africa"
                   fill
                   sizes="(min-width: 1024px) 560px, 92vw"
                   className="object-cover"

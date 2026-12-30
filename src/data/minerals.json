@@ -2,30 +2,122 @@
   {
     "slug": "gold",
     "name": "Gold",
-    "shortDescription": "Natural gold ore sourced from independent miners and traders across East Africa.",
-    "fullDescription": "BAJUDAH AFRICA sources natural gold ore from independent miners and traders across East Africa and connects supply with international buyers.\n\nPricing, specifications and current availability are confirmed privately for each enquiry. Share your required quantity, unit and destination market to start the conversation.",
-    "image": "/images/minerals/gold.webp",
-    "imageAlt": "Natural gold ore specimen with golden metallic veins in dark rock",
-    "gallery": [],
+    "shortDescription": "Gold nuggets and cast gold bars sourced from East African supply.",
+    "fullDescription": "BAJUDAH AFRICA sources gold from independent miners and traders across East Africa. Our gold range includes natural nuggets, shown as irregular grains and small pieces with a bright yellow metallic surface, and cast gold bars with a rough, hand-poured finish.\n\nPricing, specifications and current availability are confirmed privately for each enquiry. Share your required quantity, unit and destination market to start the conversation.",
+    "image": "/images/minerals/gold-nuggets.webp",
+    "imageAlt": "A pile of natural gold nuggets on a dark background",
+    "gallery": [
+      {
+        "image": "/images/minerals/gold-bars-stamped.webp",
+        "alt": "Stamped gold bars stacked in close-up, showing embossed markings",
+        "label": "Stamped gold bars"
+      },
+      {
+        "image": "/images/minerals/gold-nuggets-gravel.webp",
+        "alt": "Gold nuggets and fine gold dust resting on dark gravel",
+        "label": "Gold nuggets in gravel"
+      },
+      {
+        "image": "/images/minerals/gold-bar-hand.webp",
+        "alt": "A hand holding a single cast gold bar with a rough gold surface",
+        "label": "Cast gold bar"
+      },
+      {
+        "image": "/images/minerals/gold-bars-stacked.webp",
+        "alt": "Rough cast gold bars stacked on a dark surface",
+        "label": "Stacked gold bars"
+      }
+    ],
     "specs": [],
     "published": true,
     "sortOrder": 1,
     "seoTitle": "Gold — BAJUDAH AFRICA",
-    "seoDescription": "Natural gold ore sourced from East Africa for international buyers. Request a quote from BAJUDAH AFRICA."
+    "seoDescription": "Gold nuggets and cast gold bars sourced from East Africa for international buyers. Request a quote from BAJUDAH AFRICA."
   },
   {
-    "slug": "copper",
-    "name": "Copper",
-    "shortDescription": "Natural copper ore sourced through our East African trading relationships.",
-    "fullDescription": "BAJUDAH AFRICA sources natural copper ore from independent miners and traders across East Africa and connects supply with international buyers.\n\nPricing, specifications and current availability are confirmed privately for each enquiry. Share your required quantity, unit and destination market to start the conversation.",
-    "image": "/images/minerals/copper.webp",
-    "imageAlt": "Rough native copper ore specimen with reddish metallic texture on dark rock",
-    "gallery": [],
+    "slug": "copper-cathode",
+    "name": "Copper Cathode",
+    "shortDescription": "Copper cathode sheets in strapped bundles for bulk supply.",
+    "fullDescription": "BAJUDAH AFRICA connects international buyers with copper cathode from East African supply. The sheets are stacked into bundles and secured with straps for handling, storage and transport.\n\nCopper cathode has a flat, smooth surface with a reddish-orange metallic finish. The bundles are shown in warehouse and loading areas. Pricing, specifications and current availability are confirmed privately for each enquiry. Share your required quantity, unit and destination market to start the conversation.",
+    "image": "/images/minerals/copper-cathode-1.webp",
+    "imageAlt": "Strapped bundles of copper cathode sheets stacked in a warehouse",
+    "gallery": [
+      {
+        "image": "/images/minerals/copper-cathode-2.webp",
+        "alt": "Copper cathode bundles strapped together in storage",
+        "label": "Bundled cathode sheets"
+      },
+      {
+        "image": "/images/minerals/copper-cathode-3.webp",
+        "alt": "A close view of strapped copper cathode sheets",
+        "label": "Cathode bundle"
+      },
+      {
+        "image": "/images/minerals/copper-cathode-4.webp",
+        "alt": "Copper cathode bundles stacked tall in a warehouse",
+        "label": "Stacked bundles"
+      },
+      {
+        "image": "/images/minerals/copper-cathode-5.webp",
+        "alt": "Copper cathode sheets in a bound bundle",
+        "label": "Copper cathode"
+      }
+    ],
     "specs": [],
     "published": true,
     "sortOrder": 2,
-    "seoTitle": "Copper — BAJUDAH AFRICA",
-    "seoDescription": "Natural copper ore sourced from East Africa for international buyers. Request a quote from BAJUDAH AFRICA."
+    "seoTitle": "Copper Cathode — BAJUDAH AFRICA",
+    "seoDescription": "Copper cathode sheets in strapped bundles sourced from East Africa for international buyers. Request a quote from BAJUDAH AFRICA."
+  },
+  {
+    "slug": "copper-concentrate",
+    "name": "Copper Concentrate",
+    "shortDescription": "Copper concentrate packed in woven bulk bags for shipment.",
+    "fullDescription": "BAJUDAH AFRICA connects international buyers with copper concentrate from East African supply. The concentrate is a dark, granular mineral product packed in woven bulk bags with lifting loops for storage and transport.\n\nThe bags are stacked in warehouses and loaded into shipping containers. Pricing, specifications and current availability are confirmed privately for each enquiry. Share your required quantity, unit and destination market to start the conversation.",
+    "image": "/images/minerals/copper-concentrate-3.webp",
+    "imageAlt": "Rows of woven bulk bags filled with dark copper concentrate inside a warehouse",
+    "gallery": [
+      {
+        "image": "/images/minerals/copper-concentrate-1.webp",
+        "alt": "Woven bulk bags filled with copper concentrate stacked in a warehouse",
+        "label": "Bagged concentrate"
+      },
+      {
+        "image": "/images/minerals/copper-concentrate-2.webp",
+        "alt": "Dark granular copper concentrate piles with bulk bags and a shipping container",
+        "label": "Concentrate ready for loading"
+      }
+    ],
+    "specs": [],
+    "published": true,
+    "sortOrder": 3,
+    "seoTitle": "Copper Concentrate — BAJUDAH AFRICA",
+    "seoDescription": "Copper concentrate packed in woven bulk bags, sourced from East Africa for international buyers. Request a quote from BAJUDAH AFRICA."
+  },
+  {
+    "slug": "copper-wire-scrap",
+    "name": "Copper Wire Scrap",
+    "shortDescription": "Copper wire scrap in bagged and baled form for recycling.",
+    "fullDescription": "BAJUDAH AFRICA connects international buyers with copper wire scrap from East African supply. The scrap is stripped copper wire, shown as loose coils in woven bulk bags and as compressed bales secured with straps.\n\nThe wire has a bright reddish-orange colour. Pricing, specifications and current availability are confirmed privately for each enquiry. Share your required quantity, unit and destination market to start the conversation.",
+    "image": "/images/minerals/copper-wire-scrap-bales.webp",
+    "imageAlt": "Strapped bales of copper wire scrap stacked in a warehouse",
+    "gallery": [
+      {
+        "image": "/images/minerals/copper-wire-scrap-bags.webp",
+        "alt": "Woven bulk bags filled with copper wire scrap",
+        "label": "Bagged wire scrap"
+      },
+      {
+        "image": "/images/minerals/copper-wire-scrap-close.webp",
+        "alt": "Close view of compressed copper wire scrap bales",
+        "label": "Compressed wire bales"
+      }
+    ],
+    "specs": [],
+    "published": true,
+    "sortOrder": 4,
+    "seoTitle": "Copper Wire Scrap — BAJUDAH AFRICA",
+    "seoDescription": "Copper wire scrap in bagged and baled form, sourced from East Africa for international buyers. Request a quote from BAJUDAH AFRICA."
   },
   {
     "slug": "tanzanite",
@@ -37,7 +129,7 @@
     "gallery": [],
     "specs": [],
     "published": true,
-    "sortOrder": 3,
+    "sortOrder": 5,
     "seoTitle": "Tanzanite — BAJUDAH AFRICA",
     "seoDescription": "Blue-violet tanzanite crystals sourced from East Africa for international buyers. Request a quote from BAJUDAH AFRICA."
   },
@@ -51,7 +143,7 @@
     "gallery": [],
     "specs": [],
     "published": true,
-    "sortOrder": 4,
+    "sortOrder": 6,
     "seoTitle": "Diamond — BAJUDAH AFRICA",
     "seoDescription": "Rough diamonds sourced from East Africa for international buyers. Request a quote from BAJUDAH AFRICA."
   },
@@ -65,7 +157,7 @@
     "gallery": [],
     "specs": [],
     "published": true,
-    "sortOrder": 5,
+    "sortOrder": 7,
     "seoTitle": "Ruby — BAJUDAH AFRICA",
     "seoDescription": "Natural ruby specimens sourced from East Africa for international buyers. Request a quote from BAJUDAH AFRICA."
   }

@@ -8,7 +8,7 @@ import { COMPANY } from "@/lib/site-data";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Contact BAJUDAH AFRICA in Nairobi, Kenya, or request a quote for East African gold, copper, tanzanite, diamond and ruby.",
+    "Contact BAJUDAH AFRICA in Nairobi, Kenya or Dar es Salaam, Tanzania, or request a quote for East African gold, copper, tanzanite, diamond and ruby.",
 };
 
 export default async function ContactPage({
@@ -60,7 +60,7 @@ export default async function ContactPage({
                   />
                   <div>
                     <span className="block text-[11px] font-medium uppercase tracking-[0.18em] text-white/50">
-                      Address
+                      Kenya office
                     </span>
                     <address className="mt-1 not-italic leading-[1.7] text-white/80">
                       {COMPANY.address.line1}
@@ -69,22 +69,43 @@ export default async function ContactPage({
                       <br />
                       {COMPANY.address.city}, {COMPANY.address.country}
                     </address>
+                    <a
+                      href={`tel:${COMPANY.phoneRaw}`}
+                      className="mt-1 inline-flex min-h-10 items-center font-medium text-white transition-colors hover:text-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
+                    >
+                      <Phone
+                        className="mr-2 h-4 w-4 shrink-0 text-gold"
+                        aria-hidden="true"
+                      />
+                      {COMPANY.phone}
+                    </a>
                   </div>
                 </li>
                 <li className="flex items-start gap-3.5">
-                  <Phone
+                  <MapPin
                     className="mt-0.5 h-4 w-4 shrink-0 text-gold"
                     aria-hidden="true"
                   />
                   <div>
                     <span className="block text-[11px] font-medium uppercase tracking-[0.18em] text-white/50">
-                      Phone
+                      Tanzania office
                     </span>
+                    <address className="mt-1 not-italic leading-[1.7] text-white/80">
+                      {COMPANY.tanzania.address.line1}
+                      <br />
+                      {COMPANY.tanzania.address.line2}
+                      <br />
+                      {COMPANY.tanzania.address.city}, {COMPANY.tanzania.address.country}
+                    </address>
                     <a
-                      href={`tel:${COMPANY.phoneRaw}`}
+                      href={`tel:${COMPANY.tanzania.phoneRaw}`}
                       className="mt-1 inline-flex min-h-10 items-center font-medium text-white transition-colors hover:text-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
                     >
-                      {COMPANY.phone}
+                      <Phone
+                        className="mr-2 h-4 w-4 shrink-0 text-gold"
+                        aria-hidden="true"
+                      />
+                      {COMPANY.tanzania.phone}
                     </a>
                   </div>
                 </li>

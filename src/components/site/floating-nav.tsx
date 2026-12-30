@@ -235,15 +235,35 @@ export function FloatingNav() {
                 </ul>
               </nav>
 
-              <div className="mt-10 space-y-3 text-sm text-white/70">
-                <a
-                  href={`tel:${COMPANY.phoneRaw}`}
-                  className="flex min-h-11 items-center gap-3 hover:text-white"
-                >
-                  <Phone className="h-4 w-4 text-gold" aria-hidden="true" />
-                  {COMPANY.phone}
-                </a>
-                <p className="leading-relaxed">{COMPANY.address.full}</p>
+              <div className="mt-10 space-y-5 text-sm text-white/70">
+                <div>
+                  <span className="block text-[11px] font-medium uppercase tracking-[0.16em] text-white/45">
+                    Kenya office
+                  </span>
+                  <a
+                    href={`tel:${COMPANY.phoneRaw}`}
+                    className="mt-1 flex min-h-11 items-center gap-3 hover:text-white"
+                  >
+                    <Phone className="h-4 w-4 text-gold" aria-hidden="true" />
+                    {COMPANY.phone}
+                  </a>
+                  <p className="leading-relaxed">{COMPANY.address.full}</p>
+                </div>
+                <div>
+                  <span className="block text-[11px] font-medium uppercase tracking-[0.16em] text-white/45">
+                    Tanzania office
+                  </span>
+                  <a
+                    href={`tel:${COMPANY.tanzania.phoneRaw}`}
+                    className="mt-1 flex min-h-11 items-center gap-3 hover:text-white"
+                  >
+                    <Phone className="h-4 w-4 text-gold" aria-hidden="true" />
+                    {COMPANY.tanzania.phone}
+                  </a>
+                  <p className="leading-relaxed">
+                    {COMPANY.tanzania.address.full}
+                  </p>
+                </div>
               </div>
 
               <div className="mt-auto pt-10">

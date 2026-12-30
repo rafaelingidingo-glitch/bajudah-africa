@@ -14,7 +14,7 @@ const poppins = Poppins({
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
 
 const siteDescription =
-  "BAJUDAH AFRICA sources minerals from independent miners and traders across East Africa and connects supply with international buyers. Explore gold, copper, tanzanite, diamond and ruby, and request a quote.";
+  "BAJUDAH AFRICA sources minerals from independent miners and traders across East Africa and connects supply with international buyers. Explore gold, copper cathode, copper concentrate, copper wire scrap, tanzanite, diamond and ruby, and request a quote.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -29,6 +29,9 @@ export const metadata: Metadata = {
     "mineral trading",
     "gold",
     "copper",
+    "copper cathode",
+    "copper concentrate",
+    "copper wire scrap",
     "tanzanite",
     "diamond",
     "ruby",

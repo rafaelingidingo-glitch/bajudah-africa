@@ -10,6 +10,15 @@ const nextConfig: NextConfig = {
       { protocol: "http", hostname: "localhost" },
     ],
   },
+  async redirects() {
+    return [
+      {
+        source: "/minerals/copper",
+        destination: "/minerals/copper-cathode",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;
